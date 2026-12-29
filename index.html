@@ -7,25 +7,17 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%230e806c' d='M5 29 24 6l19 23-6 5-13-16-13 16z'/%3E%3Cpath fill='%230b1828' d='M14 31 24 19l10 12v11H14z'/%3E%3Cpath fill='white' d='M21 32h6v10h-6z'/%3E%3C/svg%3E">
 
 <link rel="stylesheet" href="styles/tokens.css">
-
 <link rel="stylesheet" href="styles/base.css">
-
 <link rel="stylesheet" href="styles/layout.css">
-
 <link rel="stylesheet" href="styles/components.css">
-
 <link rel="stylesheet" href="styles/home.css">
-
+<link rel="stylesheet" href="styles/comparison.css">
 <link rel="stylesheet" href="styles/application.css">
-
 <link rel="stylesheet" href="styles/admin.css">
-
 <link rel="stylesheet" href="styles/responsive.css">
-
 <link rel="stylesheet" href="styles/animations.css">
 </head>
 <body>
-
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
 <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></symbol>
 <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
@@ -102,7 +94,25 @@
 <article class="card plan"><span class="plan-icon" aria-hidden="true"><svg class="icon"><use href="#i-launch"/></svg></span><span class="eyebrow">للبداية</span><h3>الانطلاقة</h3><div><span class="plan-price" data-month="0" data-year="0">0</span> <span class="muted">ريال / شهر</span></div><ul><li>واجهة متجر متجاوبة</li><li>إدارة المنتجات والطلبات</li><li>تصميم عربي</li></ul><a href="#start" class="btn secondary" data-plan="الانطلاقة">اختر الانطلاقة</a></article>
 <article class="card plan featured"><span class="plan-icon" aria-hidden="true"><svg class="icon"><use href="#i-growth"/></svg></span><span class="eyebrow">للنمو</span><h3>النمو</h3><div><span class="plan-price" data-month="99" data-year="79">99</span> <span class="muted">ريال / شهر</span></div><ul><li>إعدادات هوية المتجر</li><li>أدوات العروض والتقارير</li><li>مساحة للتكاملات</li></ul><a href="#start" class="btn primary" data-plan="النمو">اختر النمو</a></article>
 <article class="card plan"><span class="plan-icon" aria-hidden="true"><svg class="icon"><use href="#i-enterprise"/></svg></span><span class="eyebrow">للتوسع</span><h3>المؤسسات</h3><div><span class="plan-price" data-month="299" data-year="239">299</span> <span class="muted">ريال / شهر</span></div><ul><li>احتياجات عمل أكثر تنوعًا</li><li>إعدادات وواجهات قابلة للتوسع</li><li>تجهيز تكاملات مخصصة</li></ul><a href="#start" class="btn secondary" data-plan="المؤسسات">اختر المؤسسات</a></article>
-</div><p class="small muted" style="margin-top:16px">يمكن تعديل أسماء الباقات وأرقامها من محرر النصوص؛ لا توجد فوترة مفعّلة في هذه الواجهة.</p></div></section>
+</div>
+
+<div class="comparison" aria-labelledby="comparison-title">
+<div class="comparison-heading"><div><p class="eyebrow">تفاصيل الباقات</p><h3 id="comparison-title">قارن المزايا المذكورة</h3></div><p>نظرة على ما ورد في بطاقات الباقات أعلاه.</p></div>
+<div class="comparison-wrap"><table aria-describedby="comparison-note">
+<thead><tr><th scope="col">الميزة</th><th scope="col">الانطلاقة</th><th scope="col">النمو</th><th scope="col">المؤسسات</th></tr></thead>
+<tbody>
+<tr><th scope="row">واجهة متجر متجاوبة</th><td data-label="الانطلاقة" class="included">مذكورة</td><td data-label="النمو" class="unmentioned">غير مذكورة</td><td data-label="المؤسسات" class="unmentioned">غير مذكورة</td></tr>
+<tr><th scope="row">إدارة المنتجات والطلبات</th><td data-label="الانطلاقة" class="included">مذكورة</td><td data-label="النمو" class="unmentioned">غير مذكورة</td><td data-label="المؤسسات" class="unmentioned">غير مذكورة</td></tr>
+<tr><th scope="row">تصميم عربي</th><td data-label="الانطلاقة" class="included">مذكورة</td><td data-label="النمو" class="unmentioned">غير مذكورة</td><td data-label="المؤسسات" class="unmentioned">غير مذكورة</td></tr>
+<tr><th scope="row">إعدادات هوية المتجر</th><td data-label="الانطلاقة" class="unmentioned">غير مذكورة</td><td data-label="النمو" class="included">مذكورة</td><td data-label="المؤسسات" class="unmentioned">غير مذكورة</td></tr>
+<tr><th scope="row">أدوات العروض والتقارير</th><td data-label="الانطلاقة" class="unmentioned">غير مذكورة</td><td data-label="النمو" class="included">مذكورة</td><td data-label="المؤسسات" class="unmentioned">غير مذكورة</td></tr>
+<tr><th scope="row">مساحة للتكاملات</th><td data-label="الانطلاقة" class="unmentioned">غير مذكورة</td><td data-label="النمو" class="included">مذكورة</td><td data-label="المؤسسات" class="unmentioned">غير مذكورة</td></tr>
+<tr><th scope="row">إعدادات وواجهات قابلة للتوسع</th><td data-label="الانطلاقة" class="unmentioned">غير مذكورة</td><td data-label="النمو" class="unmentioned">غير مذكورة</td><td data-label="المؤسسات" class="included">مذكورة</td></tr>
+<tr><th scope="row">تجهيز تكاملات مخصصة</th><td data-label="الانطلاقة" class="unmentioned">غير مذكورة</td><td data-label="النمو" class="unmentioned">غير مذكورة</td><td data-label="المؤسسات" class="included">مذكورة</td></tr>
+</tbody></table></div>
+<p id="comparison-note" class="comparison-note">«غير مذكورة» تعني أن الميزة لم تُحدد في بطاقة الباقة، ولا تعني تأكيد عدم توفرها. الباقات والمزايا أمثلة وليست اشتراكات مفعّلة.</p>
+</div>
+<p class="small muted" style="margin-top:16px">يمكن تعديل أسماء الباقات وأرقامها من محرر النصوص؛ لا توجد فوترة مفعّلة في هذه الواجهة.</p></div></section>
 
 <section id="steps"><div class="container"><div class="section-head"><div><p class="eyebrow">بداية واضحة</p><h2>خطوات ترسم طريق متجرك</h2></div></div><div class="steps"><article class="step"><strong>01</strong><h3>أخبرنا عن نشاطك</h3><p class="muted">أرسل اسمك ونوع تجارتك والباقة التي تفضلها.</p></article><article class="step"><strong>02</strong><h3>استكشف لوحة التاجر</h3><p class="muted">جرّب تنظيم المتاجر والمنتجات في واجهة المحاكاة.</p></article><article class="step"><strong>03</strong><h3>جهّز الإطلاق الفعلي</h3><p class="muted">يحتاج إنشاء المتاجر المستقلة والتكاملات إلى تطوير وربط لاحق.</p></article></div></div></section>
 
@@ -130,19 +140,12 @@
 </main></div><div class="drawer" id="ad-drawer" hidden><div class="drawer-inner"><div class="work-head"><h3 id="ad-form-title">إضافة منتج</h3><button class="btn secondary" id="ad-cancel" type="button">إغلاق</button></div><form id="ad-form" style="margin-top:20px"><div class="field"><label for="ad-name">الاسم</label><input id="ad-name" required></div><div class="field"><label for="ad-price">السعر</label><input id="ad-price" type="number" min="0" step="any" required></div><div class="field"><label for="ad-category">الفئة</label><input id="ad-category"></div><div class="field"><label for="ad-description">الوصف</label><textarea id="ad-description"></textarea></div><button type="submit" class="btn primary">حفظ</button><p id="ad-form-status" role="status"></p></form></div></div></div>
 
 <script src="scripts/navigation.js"></script>
-
 <script src="scripts/home-interactions.js"></script>
-
 <script src="scripts/lead-form.js"></script>
-
 <script src="scripts/accounts.js"></script>
-
 <script src="scripts/workspace.js"></script>
-
 <script src="scripts/admin-data.js"></script>
-
 <script src="scripts/admin-interactions.js"></script>
-
 <script src="scripts/app.js"></script>
 </body>
 </html>

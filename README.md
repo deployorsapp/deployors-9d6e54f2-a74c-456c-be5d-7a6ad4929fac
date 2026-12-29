@@ -17,6 +17,7 @@
 - `styles/layout.css`
 - `styles/components.css`
 - `styles/home.css`
+- `styles/comparison.css`
 - `styles/application.css`
 - `styles/admin.css`
 - `styles/responsive.css`
