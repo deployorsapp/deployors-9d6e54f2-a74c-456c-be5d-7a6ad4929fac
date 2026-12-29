@@ -2,7 +2,7 @@
   "name": "deployors-site",
   "private": true,
   "version": "1.0.0",
-  "description": "مدار | مساحة تجارتك",
+  "description": "مدار | مساحة تجارتك للنمو",
   "scripts": {
     "start": "npx serve ."
   }

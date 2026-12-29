@@ -1,4 +1,4 @@
-# مدار | مساحة تجارتك
+# مدار | مساحة تجارتك للنمو
 
 موقع أنشئ باستخدام Deployors.
 
@@ -17,7 +17,7 @@
 - `styles/layout.css`
 - `styles/components.css`
 - `styles/home.css`
-- `styles/workspace.css`
+- `styles/application.css`
 - `styles/admin.css`
 - `styles/responsive.css`
 - `styles/animations.css`
@@ -26,10 +26,11 @@
 
 - `scripts/navigation.js`
 - `scripts/home-interactions.js`
-- `scripts/forms.js`
+- `scripts/lead-form.js`
 - `scripts/accounts.js`
-- `scripts/merchant.js`
-- `scripts/admin.js`
+- `scripts/workspace.js`
+- `scripts/admin-data.js`
+- `scripts/admin-interactions.js`
 - `scripts/app.js`
 
 ## التشغيل والرفع
