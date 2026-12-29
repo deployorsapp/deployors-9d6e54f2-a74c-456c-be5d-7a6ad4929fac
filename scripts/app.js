@@ -1,0 +1,2 @@
+
+try{async function initAdminButton(){try{if(typeof Deployors==='undefined'||!Deployors.admin)return;const state=await Deployors.admin.status(),button=document.getElementById('open-admin');if(button&&state.owner){button.hidden=false;button.addEventListener('click',async()=>{try{await Deployors.admin.open()}catch(e){alert(e.message)}})}}catch(e){console.error(e)}}initAdminButton()}catch(e){console.error(e)}
