@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مدار | مساحة تجارتك للنمو</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%230e806c' d='M5 29 24 6l19 23-6 5-13-16-13 16z'/%3E%3Cpath fill='%230b1828' d='M14 31 24 19l10 12v11H14z'/%3E%3Cpath fill='white' d='M21 32h6v10h-6z'/%3E%3C/svg%3E">
-
 <link rel="stylesheet" href="styles/tokens.css">
 <link rel="stylesheet" href="styles/base.css">
 <link rel="stylesheet" href="styles/layout.css">
 <link rel="stylesheet" href="styles/components.css">
 <link rel="stylesheet" href="styles/home.css">
+<link rel="stylesheet" href="styles/billing.css">
 <link rel="stylesheet" href="styles/comparison.css">
 <link rel="stylesheet" href="styles/application.css">
 <link rel="stylesheet" href="styles/admin.css">
@@ -41,6 +41,8 @@
 <symbol id="i-launch" viewBox="0 0 24 24"><path d="M12 15c4-2 6-6 6-11-5 0-9 2-11 6l5 5Z"/><path d="m7 10-3 1-1 4 5-1m4 1-1 5 4-1 1-3M6 18l-2 2m5-2-1 3"/><circle cx="14" cy="8" r="1.5"/></symbol>
 <symbol id="i-growth" viewBox="0 0 24 24"><path d="M12 21v-8m0 5c-4 0-7-2-7-6 4 0 7 2 7 6Zm0-4c0-5 3-8 7-9 0 5-2 8-7 9ZM5 21h14"/></symbol>
 <symbol id="i-enterprise" viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-4h6v4M8 10h1m6 0h1M8 13h1m6 0h1M12 9v4"/></symbol>
+<symbol id="i-month" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="15" rx="3"/><path d="M7.5 3.5v4M16.5 3.5v4M3.5 10h17M8 14h2M8 17h2M14 14h2"/></symbol>
+<symbol id="i-year" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="15" rx="3"/><path d="M7.5 3.5v4M16.5 3.5v4M3.5 10h17M8 14h2M14 14h2M8 17h2M14 17h2"/></symbol>
 </svg>
 
 <header class="site-header"><div class="container nav-wrap">
@@ -89,18 +91,18 @@
 
 <section class="dark-section" id="dashboard"><div class="container"><div class="section-head"><div><p class="eyebrow">لوحة التاجر</p><h2>وضوح أكبر في كل خطوة</h2></div><p class="lead">استكشف كيف يمكن تنظيم أقسام العمل اليومية في واجهة واحدة.</p></div><div class="dash-preview"><div class="tabs" role="tablist" aria-label="معاينة لوحة التاجر"><button class="tab" role="tab" aria-selected="true" data-preview="orders">الطلبات</button><button class="tab" role="tab" aria-selected="false" data-preview="products">المنتجات</button><button class="tab" role="tab" aria-selected="false" data-preview="customers">العملاء</button><button class="tab" role="tab" aria-selected="false" data-preview="reports">التقارير</button></div><div class="preview-table" id="preview-table"><div><b>الطلبات</b><span>متابعة حالة الطلب وتفاصيله</span></div><div><span>طلب عطر عود ملكي</span><span>قيد التجهيز</span></div><div><span>طلب طقم قهوة مختصة</span><span>جديد</span></div></div></div><p class="small" style="margin-top:12px;color:#b9cacb">الأسماء المعروضة لتوضيح تصميم الواجهة فقط.</p></div></section>
 
-<section id="pricing" class="pricing"><div class="container"><div class="section-head"><div><p class="eyebrow">الباقات والخطط</p><h2>مساحة لكل مرحلة من تجارتك</h2></div><p class="lead">أسماء الباقات والأسعار أدناه أمثلة قابلة للتعديل، وليست اشتراكات مفعّلة.</p></div><div class="tabs" role="group" aria-label="دورة الفوترة"><button class="tab on" type="button" data-cycle="monthly" aria-pressed="true">شهري</button><button class="tab" type="button" data-cycle="yearly" aria-pressed="false">سنوي</button></div>
+<section id="pricing" class="pricing"><div class="container"><div class="section-head"><div><p class="eyebrow">الباقات والخطط</p><h2>مساحة لكل مرحلة من تجارتك</h2></div><p class="lead">أسماء الباقات والأسعار أدناه أمثلة قابلة للتعديل، وليست اشتراكات مفعّلة.</p></div>
+<div class="billing-toggle" role="group" aria-label="دورة الفوترة">
+<button class="tab on" type="button" data-cycle="monthly" aria-pressed="true"><span class="billing-icon"><svg class="icon" aria-hidden="true"><use href="#i-month"/></svg></span><span>شهري</span></button>
+<button class="tab" type="button" data-cycle="yearly" aria-pressed="false"><span class="billing-icon"><svg class="icon" aria-hidden="true"><use href="#i-year"/></svg></span><span>سنوي</span></button>
+</div>
 <div class="grid-3 plans">
 <article class="card plan"><span class="plan-icon" aria-hidden="true"><svg class="icon"><use href="#i-launch"/></svg></span><span class="eyebrow">للبداية</span><h3>الانطلاقة</h3><div><span class="plan-price" data-month="0" data-year="0">0</span> <span class="muted">ريال / شهر</span></div><ul><li>واجهة متجر متجاوبة</li><li>إدارة المنتجات والطلبات</li><li>تصميم عربي</li></ul><a href="#start" class="btn secondary" data-plan="الانطلاقة">اختر الانطلاقة</a></article>
 <article class="card plan featured"><span class="plan-icon" aria-hidden="true"><svg class="icon"><use href="#i-growth"/></svg></span><span class="eyebrow">للنمو</span><h3>النمو</h3><div><span class="plan-price" data-month="99" data-year="79">99</span> <span class="muted">ريال / شهر</span></div><ul><li>إعدادات هوية المتجر</li><li>أدوات العروض والتقارير</li><li>مساحة للتكاملات</li></ul><a href="#start" class="btn primary" data-plan="النمو">اختر النمو</a></article>
 <article class="card plan"><span class="plan-icon" aria-hidden="true"><svg class="icon"><use href="#i-enterprise"/></svg></span><span class="eyebrow">للتوسع</span><h3>المؤسسات</h3><div><span class="plan-price" data-month="299" data-year="239">299</span> <span class="muted">ريال / شهر</span></div><ul><li>احتياجات عمل أكثر تنوعًا</li><li>إعدادات وواجهات قابلة للتوسع</li><li>تجهيز تكاملات مخصصة</li></ul><a href="#start" class="btn secondary" data-plan="المؤسسات">اختر المؤسسات</a></article>
 </div>
-
-<div class="comparison" aria-labelledby="comparison-title">
-<div class="comparison-heading"><div><p class="eyebrow">تفاصيل الباقات</p><h3 id="comparison-title">قارن المزايا المذكورة</h3></div><p>نظرة على ما ورد في بطاقات الباقات أعلاه.</p></div>
-<div class="comparison-wrap"><table aria-describedby="comparison-note">
-<thead><tr><th scope="col">الميزة</th><th scope="col">الانطلاقة</th><th scope="col">النمو</th><th scope="col">المؤسسات</th></tr></thead>
-<tbody>
+<div class="comparison" aria-labelledby="comparison-title"><div class="comparison-heading"><div><p class="eyebrow">تفاصيل الباقات</p><h3 id="comparison-title">قارن المزايا المذكورة</h3></div><p>نظرة على ما ورد في بطاقات الباقات أعلاه.</p></div>
+<div class="comparison-wrap"><table aria-describedby="comparison-note"><thead><tr><th scope="col">الميزة</th><th scope="col">الانطلاقة</th><th scope="col">النمو</th><th scope="col">المؤسسات</th></tr></thead><tbody>
 <tr><th scope="row">واجهة متجر متجاوبة</th><td data-label="الانطلاقة" class="included">مذكورة</td><td data-label="النمو" class="unmentioned">غير مذكورة</td><td data-label="المؤسسات" class="unmentioned">غير مذكورة</td></tr>
 <tr><th scope="row">إدارة المنتجات والطلبات</th><td data-label="الانطلاقة" class="included">مذكورة</td><td data-label="النمو" class="unmentioned">غير مذكورة</td><td data-label="المؤسسات" class="unmentioned">غير مذكورة</td></tr>
 <tr><th scope="row">تصميم عربي</th><td data-label="الانطلاقة" class="included">مذكورة</td><td data-label="النمو" class="unmentioned">غير مذكورة</td><td data-label="المؤسسات" class="unmentioned">غير مذكورة</td></tr>
@@ -109,15 +111,11 @@
 <tr><th scope="row">مساحة للتكاملات</th><td data-label="الانطلاقة" class="unmentioned">غير مذكورة</td><td data-label="النمو" class="included">مذكورة</td><td data-label="المؤسسات" class="unmentioned">غير مذكورة</td></tr>
 <tr><th scope="row">إعدادات وواجهات قابلة للتوسع</th><td data-label="الانطلاقة" class="unmentioned">غير مذكورة</td><td data-label="النمو" class="unmentioned">غير مذكورة</td><td data-label="المؤسسات" class="included">مذكورة</td></tr>
 <tr><th scope="row">تجهيز تكاملات مخصصة</th><td data-label="الانطلاقة" class="unmentioned">غير مذكورة</td><td data-label="النمو" class="unmentioned">غير مذكورة</td><td data-label="المؤسسات" class="included">مذكورة</td></tr>
-</tbody></table></div>
-<p id="comparison-note" class="comparison-note">«غير مذكورة» تعني أن الميزة لم تُحدد في بطاقة الباقة، ولا تعني تأكيد عدم توفرها. الباقات والمزايا أمثلة وليست اشتراكات مفعّلة.</p>
-</div>
+</tbody></table></div><p id="comparison-note" class="comparison-note">«غير مذكورة» تعني أن الميزة لم تُحدد في بطاقة الباقة، ولا تعني تأكيد عدم توفرها. الباقات والمزايا أمثلة وليست اشتراكات مفعّلة.</p></div>
 <p class="small muted" style="margin-top:16px">يمكن تعديل أسماء الباقات وأرقامها من محرر النصوص؛ لا توجد فوترة مفعّلة في هذه الواجهة.</p></div></section>
 
 <section id="steps"><div class="container"><div class="section-head"><div><p class="eyebrow">بداية واضحة</p><h2>خطوات ترسم طريق متجرك</h2></div></div><div class="steps"><article class="step"><strong>01</strong><h3>أخبرنا عن نشاطك</h3><p class="muted">أرسل اسمك ونوع تجارتك والباقة التي تفضلها.</p></article><article class="step"><strong>02</strong><h3>استكشف لوحة التاجر</h3><p class="muted">جرّب تنظيم المتاجر والمنتجات في واجهة المحاكاة.</p></article><article class="step"><strong>03</strong><h3>جهّز الإطلاق الفعلي</h3><p class="muted">يحتاج إنشاء المتاجر المستقلة والتكاملات إلى تطوير وربط لاحق.</p></article></div></div></section>
-
 <section id="faq" class="themes"><div class="container grid-2"><div><p class="eyebrow">الأسئلة الشائعة</p><h2>إجابات قبل البداية</h2><p class="lead" style="margin-top:16px">تعرف على ما يمكنك استكشافه الآن وما يحتاج إلى تجهيز فعلي.</p></div><div class="faq-list"><details><summary>هل ينشأ متجر فعلي عند التسجيل؟</summary><p>لا، واجهة إنشاء المتاجر الحالية محاكاة في الذاكرة، وتحتاج بنية فعلية قبل الإطلاق.</p></details><details><summary>هل يمكن استكشاف عدة متاجر؟</summary><p>نعم، داخل المحاكاة يمكنك إنشاء أكثر من متجر والتبديل بينها خلال الجلسة.</p></details><details><summary>هل الدفع والشحن مفعّلان؟</summary><p>لا، يتطلب كل منهما تكاملًا وتنفيذًا واختبارًا فعليًا قبل الاستخدام.</p></details><details><summary>كيف أبدأ؟</summary><p>أرسل نموذج البدء أو افتح واجهة التاجر لاستكشاف تجربة الإدارة.</p></details></div></div></section>
-
 <section id="start" class="start"><div class="container start-layout"><div class="stack"><p class="eyebrow">خطوتك الأولى</p><h2>لنبدأ بفهم تجارتك</h2><p class="lead">أرسل تفاصيل نشاطك لنحتفظ بطلبك، أو استكشف واجهة التاجر بنفسك.</p><button type="button" class="btn secondary" data-open-view="account">استكشف حساب التاجر</button></div>
 <form class="start-form" id="start-form" novalidate><div class="form-grid"><div class="field"><label for="lead-name">الاسم</label><input id="lead-name" name="name" autocomplete="name" required><span class="error" id="lead-name-error"></span></div><div class="field"><label for="lead-phone">رقم التواصل</label><input id="lead-phone" name="phone" type="tel" autocomplete="tel" required><span class="error" id="lead-phone-error"></span></div><div class="field"><label for="lead-activity">نوع النشاط</label><select id="lead-activity" name="activity" required><option value="">اختر النشاط</option><option>أزياء</option><option>عطور وعناية</option><option>قهوة وأغذية</option><option>إلكترونيات</option><option>هدايا</option><option>نشاط آخر</option></select><span class="error" id="lead-activity-error"></span></div><div class="field"><label for="lead-plan">الباقة المفضلة</label><select id="lead-plan" name="plan" required><option value="">اختر الباقة</option><option>الانطلاقة</option><option>النمو</option><option>المؤسسات</option></select><span class="error" id="lead-plan-error"></span></div><div class="full"><button class="btn primary" type="submit">إرسال طلب البدء <svg class="icon icon-sm"><use href="#i-arrow"/></svg></button><p class="small muted" style="margin-top:8px">إرسال الطلب لا ينشئ متجرًا أو اشتراكًا تلقائيًا.</p><p id="lead-status" role="status" aria-live="polite"></p></div></div></form></div></section>
 </section>
@@ -126,7 +124,6 @@
 
 <section data-view="workspace" class="view-wrap"><div class="container"><div class="view-heading"><div><p class="eyebrow">مساحة التاجر</p><h2>لوحة إدارة المتجر</h2></div><div class="tabs"><button type="button" class="btn secondary" data-open-view="storefront"><svg class="icon icon-sm"><use href="#i-shop"/></svg>معاينة المتجر</button><button type="button" class="btn secondary" id="signout">تسجيل الخروج</button></div></div><p class="notice">المتاجر والمنتجات والإعدادات في هذه المساحة محاكاة محلية مؤقتة، وليست متاجر مستقلة منشورة.</p>
 <div class="workspace" style="margin-top:20px"><aside class="work-side"><h3>إدارة المتجر</h3><div class="work-menu" id="work-menu"></div></aside><div class="work-main"><div class="card"><div class="work-head"><div><p class="small muted" id="account-label">حساب التاجر</p><h3 id="store-heading">اختر متجرًا للبدء</h3></div><div class="tabs"><label class="field"><span class="small">المتجر الحالي</span><select id="store-select" aria-label="المتجر الحالي"><option value="">لا توجد متاجر</option></select></label><button class="btn primary" id="new-store" type="button"><svg class="icon icon-sm"><use href="#i-plus"/></svg>إنشاء متجر</button></div></div><div id="store-create" hidden><hr class="divider"><form id="store-form" class="form-grid"><div class="field"><label for="store-name">اسم المتجر</label><input id="store-name" required maxlength="60"><span class="error" id="store-name-error"></span></div><div class="field"><label for="store-slug">اسم الرابط المقترح</label><input id="store-slug" placeholder="my-store" pattern="[a-z0-9-]+" required><span class="error" id="store-slug-error"></span></div><div class="full"><button class="btn primary" type="submit">إضافة للمحاكاة</button> <button class="btn secondary" type="button" id="cancel-store">إلغاء</button></div></form></div></div><div id="work-content" class="work-content"><div class="empty">أضف متجرًا لتبدأ استكشاف لوحة التاجر.</div></div></div></div></div></section>
-
 <section data-view="storefront" class="view-wrap"><div class="container"><div class="view-heading"><div><p class="eyebrow">معاينة محلية</p><h2>واجهة المتجر</h2></div><button class="btn secondary" type="button" data-open-view="workspace">العودة للوحة التاجر</button></div><p class="notice">هذه معاينة داخل الصفحة، وليست متجرًا منشورًا ولا تستقبل طلبات.</p><div id="storefront-content" style="margin-top:20px"><div class="empty">أضف متجرًا ومنتجات من لوحة التاجر لعرضها هنا.</div></div></div></section>
 </main>
 
