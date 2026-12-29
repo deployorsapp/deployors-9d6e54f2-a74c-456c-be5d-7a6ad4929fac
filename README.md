@@ -29,6 +29,7 @@
 - `scripts/navigation.js`
 - `scripts/home-interactions.js`
 - `scripts/billing.js`
+- `scripts/plan-summary.js`
 - `scripts/lead-form.js`
 - `scripts/accounts.js`
 - `scripts/workspace.js`
